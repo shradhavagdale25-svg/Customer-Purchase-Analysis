@@ -1,0 +1,21 @@
+store_id,store_name,city,store_type,opening_date,store_status
+S001,UrbanMart Bengaluru Prime,Bengaluru,Flagship,2015-10-03,Active
+S002,UrbanMart Bengaluru Elite,Bengaluru,Express,2015-07-03,Active
+S003,UrbanMart Delhi Grand,Delhi,Standard,2015-04-03,Active
+S004,UrbanMart Kochi Prime,Kochi,Standard,2022-04-08,Closed
+S005,UrbanMart Mumbai Grand,Mumbai,Express,2022-08-05,Active
+S006,UrbanMart Hyderabad Metro,Hyderabad,Standard,2023-04-22,Active
+S007,UrbanMart Chandigarh City,Chandigarh,Standard,2020-10-14,Active
+S008,UrbanMart Kolkata Metro,Kolkata,Standard,2021-03-10,Active
+S009,UrbanMart Kolkata Metro,Kolkata,Flagship,2018-09-17,Active
+S010,UrbanMart Pune High Street,Pune,Standard,2019-10-13,Active
+S011,UrbanMart Indore Royal,Indore,Express,2017-08-07,Active
+S012,UrbanMart Ahmedabad Urban,Ahmedabad,Standard,2022-01-23,Active
+S013,UrbanMart Chandigarh Metro,Chandigarh,Express,2017-02-02,Active
+S014,UrbanMart Chandigarh Urban,Chandigarh,Flagship,2019-06-09,Active
+S015,UrbanMart Chennai Central,Chennai,Standard,2023-04-09,Closed
+S016,UrbanMart Goa Junction,Goa,Standard,2017-03-19,Active
+S017,UrbanMart Jaipur Royal,Jaipur,Standard,2021-08-22,Active
+S018,UrbanMart Coimbatore Urban,Coimbatore,Express,2019-05-12,Active
+S019,UrbanMart Pune Central,Pune,Standard,2022-11-26,Closed
+S020,UrbanMart Lucknow City,Lucknow,Flagship,2017-04-22,Active

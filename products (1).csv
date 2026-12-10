@@ -1,0 +1,101 @@
+product_id,product_name,category,sub_category,product_status
+P0001,Cast Iron Skillet,Home & Kitchen,Cookware,Active
+P0002,Electric Kettle,Home & Kitchen,Small Appliances,Active
+P0003,Galaxy Smartphone,Electronics,Mobile Phones,Discontinued
+P0004,Mirrorless Camera,Electronics,Cameras,Active
+P0005,Yoga Mat,Sports & Fitness,Fitness Equipment,Active
+P0006,Casual Sneakers,Fashion,Footwear,Active
+P0007,Resistance Bands Set,Sports & Fitness,Fitness Equipment,Active
+P0008,Men's Denim Jacket,Fashion,Men's Apparel,Active
+P0009,Pixel Phone,Electronics,Mobile Phones,Active
+P0010,Sandals,Fashion,Footwear,Active
+P0011,Track Suit,Sports & Fitness,Sportswear,Discontinued
+P0012,Women's Top,Fashion,Women's Apparel,Discontinued
+P0013,Sticky Notes Pack,Books & Stationery,Stationery,Active
+P0014,Women's Blazer,Fashion,Women's Apparel,Active
+P0015,Induction Cooktop,Home & Kitchen,Small Appliances,Discontinued
+P0016,Men's Casual Shirt,Fashion,Men's Apparel,Active
+P0017,Sunscreen Lotion,Beauty & Personal Care,Skincare,Active
+P0018,Wooden Photo Frame,Home & Kitchen,Home Decor,Active
+P0019,UltraBook 14,Electronics,Laptops,Active
+P0020,Wall Art Canvas,Home & Kitchen,Home Decor,Active
+P0021,Fantasy Novel,Books & Stationery,Fiction,Active
+P0022,Hair Dryer,Beauty & Personal Care,Haircare,Active
+P0023,Toaster,Home & Kitchen,Small Appliances,Active
+P0024,Hand Blender,Home & Kitchen,Small Appliances,Active
+P0025,Face Wash,Beauty & Personal Care,Skincare,Active
+P0026,Wireless Earbuds,Electronics,Headphones,Active
+P0027,Men's Track Pants,Fashion,Men's Apparel,Active
+P0028,Formal Leather Shoes,Fashion,Footwear,Active
+P0029,Action Camera,Electronics,Cameras,Active
+P0030,Men's Formal Trousers,Fashion,Men's Apparel,Active
+P0031,Aftershave Lotion,Beauty & Personal Care,Fragrances,Active
+P0032,Bluetooth Neckband,Electronics,Headphones,Active
+P0033,Foam Roller,Sports & Fitness,Fitness Equipment,Active
+P0034,Sports Bra,Sports & Fitness,Sportswear,Active
+P0035,Kadai Set,Home & Kitchen,Cookware,Active
+P0036,Men's Polo T-Shirt,Fashion,Men's Apparel,Active
+P0037,Thriller Paperback,Books & Stationery,Fiction,Active
+P0038,Decorative Vase,Home & Kitchen,Home Decor,Active
+P0039,Gym T-Shirt,Sports & Fitness,Sportswear,Active
+P0040,Gel Pen Set,Books & Stationery,Stationery,Active
+P0041,Adjustable Dumbbells,Sports & Fitness,Fitness Equipment,Active
+P0042,Sketchbook,Books & Stationery,Stationery,Active
+P0043,Desk Organizer,Books & Stationery,Stationery,Active
+P0044,Hair Conditioner,Beauty & Personal Care,Haircare,Active
+P0045,Romance Novel,Books & Stationery,Fiction,Discontinued
+P0046,Sports Slides,Fashion,Footwear,Active
+P0047,Notebook Pack,Books & Stationery,Stationery,Active
+P0048,Women's Maxi Dress,Fashion,Women's Apparel,Discontinued
+P0049,Instant Camera,Electronics,Cameras,Active
+P0050,Classic Literature Set,Books & Stationery,Fiction,Active
+P0051,Non-Stick Frying Pan,Home & Kitchen,Cookware,Active
+P0052,OnePlus Nord Phone,Electronics,Mobile Phones,Active
+P0053,Deodorant Spray,Beauty & Personal Care,Fragrances,Active
+P0054,Hair Oil,Beauty & Personal Care,Haircare,Active
+P0055,Women's Kurta Set,Fashion,Women's Apparel,Active
+P0056,Hair Straightener,Beauty & Personal Care,Haircare,Active
+P0057,Stainless Steel Cookware Set,Home & Kitchen,Cookware,Active
+P0058,iPhone Style Handset,Electronics,Mobile Phones,Active
+P0059,Pressure Cooker,Home & Kitchen,Cookware,Active
+P0060,Body Mist,Beauty & Personal Care,Fragrances,Active
+P0061,Wall Clock,Home & Kitchen,Home Decor,Active
+P0062,Sports Earphones,Electronics,Headphones,Active
+P0063,Eau de Parfum,Beauty & Personal Care,Fragrances,Active
+P0064,DSLR Camera,Electronics,Cameras,Active
+P0065,Mystery Novel,Books & Stationery,Fiction,Active
+P0066,Body Lotion,Beauty & Personal Care,Skincare,Active
+P0067,Training Shorts,Sports & Fitness,Sportswear,Active
+P0068,Running Shoes,Fashion,Footwear,Active
+P0069,Business Notebook,Electronics,Laptops,Active
+P0070,Anti-Aging Serum,Beauty & Personal Care,Skincare,Active
+P0071,Shampoo,Beauty & Personal Care,Haircare,Active
+P0072,Over-Ear Headphones,Electronics,Headphones,Active
+P0073,Redmi Note Phone,Electronics,Mobile Phones,Discontinued
+P0074,Women's Denim Jeans,Fashion,Women's Apparel,Active
+P0075,Perfume Gift Set,Beauty & Personal Care,Fragrances,Discontinued
+P0076,ChromeBook Lite,Electronics,Laptops,Active
+P0077,Compression Leggings,Sports & Fitness,Sportswear,Active
+P0078,Mixer Grinder,Home & Kitchen,Small Appliances,Active
+P0079,Noise Cancelling Headset,Electronics,Headphones,Active
+P0080,Skipping Rope,Sports & Fitness,Fitness Equipment,Discontinued
+P0081,2-in-1 Convertible Laptop,Electronics,Laptops,Active
+P0082,Gaming Laptop Pro,Electronics,Laptops,Active
+P0083,Face Moisturizer,Beauty & Personal Care,Skincare,Active
+P0084,Point and Shoot Camera,Electronics,Cameras,Active
+P0085,Table Lamp,Home & Kitchen,Home Decor,Active
+P0086,Cast Iron Skillet (2024 Edition),Home & Kitchen,Cookware,Active
+P0087,Electric Kettle (2024 Edition),Home & Kitchen,Small Appliances,Discontinued
+P0088,Galaxy Smartphone (2024 Edition),Electronics,Mobile Phones,Active
+P0089,Mirrorless Camera (2024 Edition),Electronics,Cameras,Active
+P0090,Yoga Mat (2024 Edition),Sports & Fitness,Fitness Equipment,Active
+P0091,Casual Sneakers (2024 Edition),Fashion,Footwear,Active
+P0092,Resistance Bands Set (2024 Edition),Sports & Fitness,Fitness Equipment,Active
+P0093,Men's Denim Jacket (2024 Edition),Fashion,Men's Apparel,Active
+P0094,Pixel Phone (2024 Edition),Electronics,Mobile Phones,Active
+P0095,Sandals (2024 Edition),Fashion,Footwear,Active
+P0096,Track Suit (2024 Edition),Sports & Fitness,Sportswear,Active
+P0097,Women's Top (2024 Edition),Fashion,Women's Apparel,Active
+P0098,Sticky Notes Pack (2024 Edition),Books & Stationery,Stationery,Active
+P0099,Women's Blazer (2024 Edition),Fashion,Women's Apparel,Active
+P0100,Induction Cooktop (2024 Edition),Home & Kitchen,Small Appliances,Active
